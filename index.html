@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>포커 칩</title>
+<meta name="description" content="카드만 있으면 됩니다. 각자 폰으로 들어와 칩을 거는 포커 테이블.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#26060d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231b3fd1'/%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23fff' stroke-width='5' stroke-dasharray='6.8 6.8'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%231b3fd1' stroke='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<p class="off-line" id="offline" role="status" hidden>연결 중이에요. 잠시만 기다려 주세요.</p>
+<main id="home" hidden><header><h1>포커 칩</h1><p>카드는 직접 돌리고, 칩은 각자 폰으로 겁니다.</p><div class="deco" aria-hidden="true"><span class="chip c0">50</span><span class="chip c1">100</span><span class="chip c2">500</span><span class="chip c3">1천</span></div></header><section class="card" id="enter"></section></main>
+<main id="lobby" hidden><section class="card inv" id="invite"></section><section class="card" id="seats"></section></main>
+<main id="play" hidden><div class="bar"><p id="info"></p><button data-a="undo" id="undo">되돌리기</button><button data-a="menu">관리</button></div>
+<div id="table"></div><section id="panel" aria-live="polite"></section></main>
+<dialog id="dlg" aria-label="관리"><div id="menu"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="config.js"></script><script src="vendor/mqtt.min.js"></script><script src="vendor/qrcode.js"></script>
+<script src="engine.js"></script><script src="net.js"></script><script src="app.js"></script>
+</body></html>
